@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title> Your Title — Mathematics</title>
-<meta name="description" content="PhD student in mathematics. Preprints and CV.">
+<title>Javier Aguilera Villegas — Mathematics</title>
+<meta name="description" content="PhD student in mathematics at ICMAT-CSIC. Preprints, talks and CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
@@ -22,11 +22,16 @@
   .abstract{margin:0 2rem 2.5rem;font-size:1rem}
   .abstract b{font-variant:small-caps}
   h2{font-size:1.2rem;font-weight:600;margin:2.5rem 0 .8rem}
-  ol.refs{list-style:none;padding:0;margin:0;counter-reset:r}
+  ol.refs,ul.entries{list-style:none;padding:0;margin:0}
+  ol.refs{counter-reset:r}
   ol.refs li{counter-increment:r;position:relative;padding-left:2.4rem;margin-bottom:1rem}
   ol.refs li::before{content:"[" counter(r) "]";position:absolute;left:0;color:var(--muted)}
+  ul.entries li{position:relative;padding-left:2.4rem;margin-bottom:1rem}
+  ul.entries li::before{content:"\2014";position:absolute;left:0;color:var(--muted)}
   .title{font-style:italic}
-  .links{font-size:.95rem}
+  .where,.links{font-size:.95rem;color:var(--muted)}
+  .links a{color:var(--link)}
+  .note{font-size:1rem;margin:0 0 1.2rem}
   footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
     font-size:.9rem;color:var(--muted)}
   @media (max-width:32rem){h1{font-size:1.9rem}.abstract{margin:0 0 2rem}}
@@ -47,13 +52,32 @@
   <ol class="refs">
     <li><span class="title">Computing the analytic rank of weight-two newforms via higher logarithmic derivatives</span> (2026).<br>
       <span class="links"><a href="papers/preprint2.pdf">PDF</a> · <a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv</a></span></li>
-
   </ol>
+
+  <h2>Research talks</h2>
+  <ul class="entries">
+    <li><span class="title">Title of the talk</span><br>
+      <span class="where">Seminar or conference name, Institution, City — March 2026.</span><br>
+      <span class="links"><a href="talks/talk1.pdf">Slides</a></span></li>
+    <li><span class="title">Title of an earlier talk</span><br>
+      <span class="where">Seminar name, ICMAT, Madrid — November 2025.</span></li>
+  </ul>
+
+  <h2>Notes / Miscellaneous</h2>
+  <p class="note">Expository notes and write-ups, mostly from seminars and reading groups. They are informal and may contain mistakes; comments are welcome.</p>
+  <ul class="entries">
+    <li><span class="title">Title of the notes</span><br>
+      <span class="where">Reading group on [topic], ICMAT — 2026.</span><br>
+      <span class="links"><a href="notes/notes1.pdf">PDF</a></span></li>
+    <li><span class="title">Title of a second set of notes</span><br>
+      <span class="where">Master's thesis, University Name — 2025.</span><br>
+      <span class="links"><a href="notes/notes2.pdf">PDF</a></span></li>
+  </ul>
 
   <h2>Curriculum vitae</h2>
   <p>Download my <a href="cv.pdf">CV (PDF)</a>.</p>
 
-  <footer>Last updated September 2026.</footer>
+  <footer>Last updated December 2026.</footer>
 </main>
 </body>
 </html>
